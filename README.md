@@ -9,7 +9,7 @@ Today I architect and ship multi-tenant platforms into Brazilian tax, labour and
 ### Writing
 
 **[An agent's report is not evidence](https://github.com/lucianomanetta/murphy/blob/main/docs/an-agents-report-is-not-evidence.md)**
-Independent observability for AI coding agents: why self-report fails and how it fails, what it means to reconstruct an agent's work from outside, the four-way separation of observed fact from inference, and where divergence concentrates across more than 50,000 observed operations. Includes the productivity finding I did not expect, which is that most agent time disappears into caution that is not proportional to risk.
+Independent observability for AI coding agents: why self-report fails and how it fails, what it means to reconstruct an agent's work from outside, the four-way separation of observed fact from inference, and where divergence concentrates. Includes the productivity finding I did not expect, which is that most agent time disappears into caution that is not proportional to risk.
 
 **[Shipping regulated systems with coding agents](https://github.com/lucianomanetta/scrap/blob/main/docs/shipping-regulated-systems-with-coding-agents.md)**
 The five decisions that have to leave the agent's reach before any code is written, specification as the real work, mutual-TLS integration with Brazilian federal APIs, and autonomy measured by blast radius instead of difficulty.
