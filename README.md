@@ -4,7 +4,7 @@ Systems architect. Twenty years building technical systems inside customer organ
 
 I led management and KPI system implementations on site for **Bekaert** in Belgium, **ArcelorMittal** in Mexico and **Vale** in Indonesia, with engagements at Petrobras, Gerdau, Holcim, St. Mary Cement in Canada and Grupo Votorantim. I have operated my own performance-management SaaS with paying client organisations since 2013.
 
-Today I architect and ship multi-tenant platforms into Brazilian tax, labour and judicial compliance, where every number has to be traceable to its source. I write the architecture, the data model, the security posture and the acceptance criteria. Coding agents implement against them.
+Today I architect and ship multi-tenant platforms into Brazilian tax, labour and judicial compliance, where every number has to be traceable to its source. I answer for every stage: architecture, data model, integrations, infrastructure, security, the AI layer and the acceptance tests. I own the specification and the verification, and coding agents implement between the two.
 
 ### Applied AI
 
@@ -14,7 +14,7 @@ Today I architect and ship multi-tenant platforms into Brazilian tax, labour and
 
 **A local inference server, built and operated.** llama.cpp as the runtime, serving an HTTP interface compatible with Chat Completions, running 4-bit quantised GGUF models with context sizing and execution parameters tuned per model. Vulkan acceleration on an integrated Intel Arc GPU with full layer offload. CPU measured against GPU for load time, latency, tokens per second, shared-memory consumption and paging, with supervision that caps execution and halts inference on critical memory, disk or GPU conditions.
 
-**Model selection decided by measurement.** Candidates assessed across twelve scripted support scenarios, scoring Brazilian Portuguese, contextual understanding, structured tool calls and resistance to instructions embedded in documents, recording where each succeeded, partially succeeded and failed, with token spend and cost tracked per turn.
+**Model selection decided by measurement.** A local 8B model ran twelve scripted support scenarios, scored on Brazilian Portuguese, contextual understanding, structured tool calls and resistance to instructions embedded in documents. Its errors led to evaluating the 30B model that the agent now runs on, with token spend and cost tracked per turn.
 
 ### Writing
 
